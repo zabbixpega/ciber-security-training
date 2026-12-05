@@ -1,7 +1,7 @@
 # Traspaso de trabajo: estado del proyecto y próximos pasos
 
 Documento para retomar el proyecto en otro equipo (PC con RTX 3090) o en otra sesión de Claude Code.
-Pídele a la nueva sesión: *"Lee docs/HANDOFF.md y continúa desde ahí."*
+Agente de instalación (Antigravity): *"Lee docs/HANDOFF.md y ejecuta la sección 3b."* · Claude Code después: *"Lee docs/HANDOFF.md y docs/SETUP-REPORT.md y continúa."*
 
 ## 1. Estado actual (v0.1, etiqueta `v0.1` en GitHub)
 
@@ -38,6 +38,35 @@ Pídele a la nueva sesión: *"Lee docs/HANDOFF.md y continúa desde ahí."*
 - Consistencia: entrenar un **LoRA del personaje** (10–20 imágenes aprobadas) en la propia 3090.
 - Recorte: quitar fondo con **BiRefNet/rembg** (nodos de ComfyUI) y separar piezas; vectorizar opcionalmente (Recraft vectorize cuesta 0,01 USD y quedan ~600 unidades en la cuenta del usuario).
 - Las imágenes generadas van en `art/` (decidir con el usuario qué se versiona).
+
+## 3b. Tarea para el agente de instalación (Antigravity u otro)
+
+El usuario delega la instalación y automatización a otro agente. Al terminar, el usuario sigue con Claude Code.
+**Alcance: solo infraestructura de generación de imágenes. No modificar `src/`, el contenido, los guiones ni el estilo de la app.**
+
+1. **Comprobar el equipo:** GPU (`nvidia-smi`), versión de driver/CUDA, espacio libre en disco (los modelos ocupan 20–60 GB), Git, Node ≥ 20 y Python si hace falta.
+2. **Instalar ComfyUI** (portable para Windows NVIDIA) **fuera del repositorio**, por ejemplo en `C:\ComfyUI`. Instalar ComfyUI-Manager.
+3. **Descargar modelos con licencia que permita uso comercial**, comprobando la licencia vigente en su página oficial:
+   - Uno principal de texto a imagen (p. ej. Qwen-Image en fp8 para 24 GB, o el más reciente con licencia abierta).
+   - Uno de edición con imágenes de referencia para consistencia de personaje (p. ej. Qwen-Image-Edit).
+   - Nodo de quitar fondo (BiRefNet o rembg).
+   Anotar en el informe nombre exacto, versión, licencia y URL de cada modelo.
+4. **Automatizar** con un script Node `scripts/comfy.mjs` que use la API HTTP de ComfyUI (`http://127.0.0.1:8188`, endpoints `/prompt`, `/history/{id}`, `/view`):
+   - `node scripts/comfy.mjs <nombre> "<prompt>" [--ar 16:9] [--n 2] [--seed N] [--ref img.png]` → guarda PNG en `art/local/` y añade una línea a `art/local/log.jsonl` (prompt, modelo, seed, tamaño, tiempo).
+   - `--nobg` para quitar el fondo (PNG con transparencia).
+   - `node scripts/comfy.mjs --batch art/nb/PROMPTS-ESTILO.md` genera los 6 estilos (A–F) en `art/local/estilos/estilo-{A..F}.png`.
+   - Guardar los workflows de ComfyUI en formato API en `scripts/comfy-workflows/*.json`.
+   - Si ComfyUI no está levantado, el script debe decirlo con un mensaje claro.
+5. **Probar de punta a punta:** generar los 6 estilos de `art/nb/PROMPTS-ESTILO.md` y una prueba con `--nobg`.
+6. **No hacer commit sin preguntar al usuario.** Las imágenes de `art/local/` no se versionan (añadir `art/local/*.png` a `.gitignore`); los scripts y workflows sí.
+7. **Escribir `docs/SETUP-REPORT.md`** con:
+   - Hardware detectado y tiempo medio por imagen.
+   - Ruta de instalación, cómo arrancar ComfyUI y cómo usar `scripts/comfy.mjs`.
+   - Modelos instalados (nombre, versión, licencia, URL).
+   - Resultado de la prueba (rutas de las 6 imágenes) y problemas pendientes.
+8. **Avisar al usuario:** *"Instalación lista. Puedes seguir con Claude: pídele que lea docs/SETUP-REPORT.md y te muestre los 6 estilos para elegir."*
+
+**Definición de terminado:** ComfyUI arranca, `node scripts/comfy.mjs prueba "a red apple on a table"` genera una imagen en `art/local/`, existen las 6 imágenes de estilo y `docs/SETUP-REPORT.md` está escrito.
 
 ## 4. Reglas que no se negocian
 
