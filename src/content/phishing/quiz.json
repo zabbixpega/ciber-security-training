@@ -1,0 +1,77 @@
+{
+  "topic": "phishing",
+  "questions": [
+    {
+      "id": "ph-1", "objective": "Concepto",
+      "q": "¿Qué es el phishing?",
+      "options": [
+        { "t": "Un engaño en el que alguien se hace pasar por una persona o entidad conocida para obtener tus datos o hacerte actuar.", "fb": "Correcto. El phishing se basa en ganarse tu confianza haciéndose pasar por alguien conocido." },
+        { "t": "Una falla del equipo que hace que lleguen correos repetidos a tu bandeja.", "fb": "No. Los correos repetidos pueden ser un problema técnico, pero el phishing es un engaño hecho a propósito por una persona." },
+        { "t": "Un programa antivirus que revisa los enlaces de tus correos.", "fb": "No. Eso describe una herramienta de protección, no una amenaza." },
+        { "t": "Una forma de publicidad legítima que envían las tiendas en línea.", "fb": "No. La publicidad legítima no busca engañarte para robar contraseñas o datos." }
+      ],
+      "correct": 0,
+      "explain": "El phishing es un engaño: el atacante se disfraza de algo conocido (empresa, banco, compañero) para que entregues datos, pagues o abras algo."
+    },
+    {
+      "id": "ph-2", "objective": "Señales",
+      "q": "Recibes un correo de «Recursos Humanos» que dice: «Reclama tu bono en la próxima hora o lo perderás». ¿Qué señal de alerta destaca primero?",
+      "options": [
+        { "t": "Que menciona a Recursos Humanos.", "fb": "No por sí solo. Muchos correos reales vienen de Recursos Humanos; lo sospechoso es otra cosa." },
+        { "t": "La urgencia: te presiona para actuar en poco tiempo.", "fb": "Correcto. La prisa busca que actúes sin pensar ni verificar." },
+        { "t": "Que está escrito en español.", "fb": "No. El idioma no indica si un correo es falso o legítimo." },
+        { "t": "Que llegó en horario laboral.", "fb": "No. La hora de llegada no es una señal de phishing." }
+      ],
+      "correct": 1,
+      "explain": "Los mensajes de phishing suelen meter prisa o miedo («última oportunidad», «se bloqueará hoy») para que no te detengas a revisar."
+    },
+    {
+      "id": "ph-3", "objective": "Señales",
+      "q": "El nombre del remitente dice «NubeCorp», pero la dirección es «rrhh@nubec0rp-bonos.example», con un cero en lugar de una «o». ¿Qué indica esto?",
+      "options": [
+        { "t": "Que el correo viene de una filial oficial de la empresa.", "fb": "No. Una letra cambiada por un número es un truco común para imitar un dominio real." },
+        { "t": "Que el servidor de correo cometió un error al mostrar la dirección.", "fb": "No. Los servidores no cambian letras por números en las direcciones." },
+        { "t": "Que es una dirección que imita a la real: una señal clara de posible phishing.", "fb": "Correcto. Los atacantes registran direcciones parecidas para que no notes la diferencia." },
+        { "t": "Que el correo es seguro porque el nombre visible es correcto.", "fb": "No. El nombre visible lo puede escribir cualquiera; lo que importa es la dirección real." }
+      ],
+      "correct": 2,
+      "explain": "El nombre visible se puede falsificar fácilmente. Revisa siempre la dirección completa: letras cambiadas o palabras añadidas son señales de engaño."
+    },
+    {
+      "id": "ph-4", "objective": "Prevención y verificación",
+      "q": "¿Cuál es una forma segura de comprobar a dónde lleva un enlace antes de abrirlo?",
+      "options": [
+        { "t": "Hacer clic para ver si la página se ve profesional.", "fb": "No. Al hacer clic ya llegaste al sitio, y las páginas falsas pueden verse idénticas a las reales." },
+        { "t": "Pasar el cursor sobre el enlace (o mantenerlo presionado en el celular) para ver la dirección real.", "fb": "Correcto. Así ves el destino verdadero sin abrirlo." },
+        { "t": "Responder al correo y preguntar si el enlace es seguro.", "fb": "No. Si el correo es falso, quien te responde es el propio atacante." },
+        { "t": "Reenviar el enlace a tus compañeros para que lo prueben.", "fb": "No. Así expones a más personas al mismo riesgo." }
+      ],
+      "correct": 1,
+      "explain": "El texto de un enlace puede decir una cosa y llevar a otra. Pasar el cursor por encima muestra el destino real sin abrirlo."
+    },
+    {
+      "id": "ph-5", "objective": "Prevención y verificación",
+      "q": "Recibes un SMS de tu «banco» que te pide confirmar tu clave en un enlace. ¿Qué es lo más seguro?",
+      "options": [
+        { "t": "Usar el enlace del SMS, pero solo escribir la mitad de la clave.", "fb": "No. Cualquier parte de tu clave ayuda al atacante y el enlace puede ser falso." },
+        { "t": "Llamar al número que aparece en el mismo SMS.", "fb": "No. Ese número también puede ser del atacante." },
+        { "t": "Contactar al banco por un canal que tú ya conoces, como su app oficial o el número de tu tarjeta.", "fb": "Correcto. Verificar por un canal que tú eliges evita caer en los datos falsos del mensaje." },
+        { "t": "Responder el SMS con tu nombre completo para que te identifiquen.", "fb": "No. Entregar datos personales a un remitente sin verificar aumenta el riesgo." }
+      ],
+      "correct": 2,
+      "explain": "Si un mensaje pide algo sensible, verifica por otro camino que tú elijas: la app oficial, el sitio que escribes tú mismo o un teléfono que ya conocías."
+    },
+    {
+      "id": "ph-6", "objective": "Qué hacer",
+      "q": "Hiciste clic en un enlace sospechoso y escribiste tu contraseña. ¿Qué haces ahora?",
+      "options": [
+        { "t": "Esperar a ver si pasa algo extraño antes de contarlo.", "fb": "No. Esperar le da tiempo al atacante para usar tu contraseña." },
+        { "t": "Cambiar esa contraseña (y donde la repetías) y avisar de inmediato a TI o soporte.", "fb": "Correcto. Actuar rápido reduce el daño y protege a tu equipo." },
+        { "t": "Borrar el correo para que no quede rastro.", "fb": "No. Borrarlo no protege tu cuenta y además quita información útil para TI." },
+        { "t": "Apagar la computadora y no volver a usar esa cuenta.", "fb": "No. La contraseña robada sigue funcionando para el atacante hasta que la cambies." }
+      ],
+      "correct": 1,
+      "explain": "Si ya caíste, actúa sin culpa y rápido: cambia la contraseña comprometida y avisa a TI o soporte. Reportar a tiempo hace la diferencia."
+    }
+  ]
+}

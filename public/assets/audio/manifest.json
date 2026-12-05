@@ -1,0 +1,432 @@
+{
+  "_info": "Coloca el archivo en public/assets/audio/sfx/ y pon su ruta relativa en file (ej. sfx/boom.mp3). Si file es null se usa el sonido sintetizado de reserva. Registra la licencia en CREDITOS.md y pon placeholder:false.",
+  "music": {
+    "_info": "La música actual es procedural (src/player/audio.js, clase Music). Para usar pistas reales, ver README.",
+    "bpm": 120
+  },
+  "sfx": {
+    "pop": {
+      "function": "UI",
+      "description": "Pop de aparición de elementos",
+      "search": "ui pop bubble short",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "click": {
+      "function": "UI",
+      "description": "Clic seco de ratón/botón",
+      "search": "mouse click dry",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "notif": {
+      "function": "UI",
+      "description": "Notificación de mensaje entrante",
+      "search": "notification message chime",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "ding": {
+      "function": "UI",
+      "description": "Ding de correo o confirmación",
+      "search": "bell ding short",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "boom": {
+      "function": "Meme",
+      "description": "Bass boom dramático (estilo meme)",
+      "search": "cinematic bass boom hit dramatic",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "thud": {
+      "function": "Énfasis",
+      "description": "Golpe grave de énfasis",
+      "search": "low thud impact",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "whoosh": {
+      "function": "Transición",
+      "description": "Whoosh de transición",
+      "search": "whoosh transition swoosh",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "whip": {
+      "function": "Transición",
+      "description": "Whip rápido para zoom",
+      "search": "fast whip swish",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "rwhoosh": {
+      "function": "Énfasis",
+      "description": "Reverse whoosh (swell que termina en seco)",
+      "search": "reverse whoosh riser short",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "glitch": {
+      "function": "Énfasis",
+      "description": "Glitch metálico digital",
+      "search": "digital glitch metallic",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "scratch": {
+      "function": "Meme",
+      "description": "Record scratch con congelado de imagen",
+      "search": "record scratch vinyl",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "sadTrombone": {
+      "function": "Meme",
+      "description": "Trombón triste de «fail»",
+      "search": "sad trombone fail",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "kaching": {
+      "function": "Meme",
+      "description": "Caja registradora «ka-ching»",
+      "search": "cash register ka-ching",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "sting": {
+      "function": "Meme",
+      "description": "Sting de suspenso «dun dun duuun»",
+      "search": "dramatic suspense sting dun dun dun",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "bonk": {
+      "function": "Meme",
+      "description": "Bonk cómico",
+      "search": "cartoon bonk hit",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "tick": {
+      "function": "UI",
+      "description": "Tic de reloj",
+      "search": "clock tick",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "ticktock": {
+      "function": "Ambiente",
+      "description": "Tic-tac acelerado",
+      "search": "clock ticking fast",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "heartbeat": {
+      "function": "Ambiente",
+      "description": "Latido de corazón grave",
+      "search": "heartbeat low",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "alarm": {
+      "function": "Énfasis",
+      "description": "Alarma corta de dos tonos",
+      "search": "short alarm two tone",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "error": {
+      "function": "UI",
+      "description": "Beep de error",
+      "search": "error beep ui",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "lock": {
+      "function": "Foley",
+      "description": "Candado que se cierra",
+      "search": "padlock close click",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "unlock": {
+      "function": "Foley",
+      "description": "Candado que se abre",
+      "search": "padlock unlock",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "chain": {
+      "function": "Foley",
+      "description": "Cadenas",
+      "search": "metal chain rattle short",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "sparkle": {
+      "function": "Énfasis",
+      "description": "Brillo / sparkle",
+      "search": "magic sparkle chime",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "success": {
+      "function": "UI",
+      "description": "Acierto en el quiz",
+      "search": "success correct answer chime",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "wrong": {
+      "function": "UI",
+      "description": "Error suave en el quiz (nunca burlón)",
+      "search": "soft wrong answer",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "chord": {
+      "function": "Música",
+      "description": "Acorde final",
+      "search": "final chord stinger uplifting",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "positive": {
+      "function": "Énfasis",
+      "description": "Impacto positivo",
+      "search": "positive impact hit",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "typing": {
+      "function": "Foley",
+      "description": "Tecleo",
+      "search": "keyboard typing",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "fan": {
+      "function": "Ambiente",
+      "description": "Ventilador de laptop acelerando",
+      "search": "laptop fan spinning up",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "sneak": {
+      "function": "Meme",
+      "description": "Pasos sigilosos (pizzicato)",
+      "search": "sneaky footsteps pizzicato",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "ring": {
+      "function": "UI",
+      "description": "Tono de llamada",
+      "search": "phone ringing",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "rewind": {
+      "function": "Transición",
+      "description": "Rebobinado de cinta",
+      "search": "tape rewind",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "sip": {
+      "function": "Foley",
+      "description": "Sorbo de café",
+      "search": "coffee sip",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "creak": {
+      "function": "Foley",
+      "description": "Puerta que rechina",
+      "search": "door creak short",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "vibrate": {
+      "function": "Vibración del teléfono",
+      "description": "Placeholder sintetizado",
+      "search": "phone vibrate buzz",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "bubbles": {
+      "function": "Burbujas",
+      "description": "Placeholder sintetizado",
+      "search": "bubbles pop underwater",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "laugh": {
+      "function": "Risita del villano (sombra)",
+      "description": "Placeholder sintetizado",
+      "search": "cartoon villain evil laugh short",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "birds": {
+      "function": "Pájaros de mañana",
+      "description": "Placeholder sintetizado",
+      "search": "morning birds chirp short",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "shatter": {
+      "function": "Cristal que se rompe (suave)",
+      "description": "Placeholder sintetizado",
+      "search": "glass shatter cartoon",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "riser": {
+      "function": "Subida de tensión antes del drop",
+      "description": "Placeholder sintetizado",
+      "search": "riser whoosh build up",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "boing": {
+      "function": "Rebote cómico",
+      "description": "Placeholder sintetizado",
+      "search": "cartoon boing spring",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "heart": {
+      "function": "Corazones de ilusión",
+      "description": "Placeholder sintetizado",
+      "search": "cute chime sparkle love",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "zap": {
+      "function": "Descarga eléctrica / glitch",
+      "description": "Placeholder sintetizado",
+      "search": "electric zap cartoon",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "coins": {
+      "function": "Monedas que caen",
+      "description": "Placeholder sintetizado",
+      "search": "coins falling cartoon",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "tada": {
+      "function": "Fanfarria de logro",
+      "description": "Placeholder sintetizado",
+      "search": "tada fanfare short success",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    },
+    "hum": {
+      "function": "Alex tararea",
+      "description": "Placeholder sintetizado",
+      "search": "humming happy short jingle",
+      "file": null,
+      "license": null,
+      "gain": 1,
+      "placeholder": true
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "topic": "ransomware",
+  "questions": [
+    {
+      "id": "rw-1", "objective": "Concepto",
+      "q": "¿Qué es el ransomware?",
+      "options": [
+        { "t": "Un tipo de malware que bloquea o cifra tus archivos y exige un pago para devolverlos.", "fb": "Correcto. «Ransom» significa rescate: secuestra la información y pide dinero." },
+        { "t": "Un servicio para guardar copias de seguridad en la nube.", "fb": "No. Eso describe un respaldo, que de hecho ayuda a protegerte del ransomware." },
+        { "t": "Un correo publicitario que llega con frecuencia.", "fb": "No. Eso se conoce como spam y no secuestra archivos." },
+        { "t": "Un programa que acelera el equipo borrando archivos temporales.", "fb": "No. Eso describe una herramienta de limpieza, no una amenaza." }
+      ],
+      "correct": 0,
+      "explain": "El ransomware es malware que secuestra tus archivos (los cifra o bloquea) y pide un rescate."
+    },
+    {
+      "id": "rw-2", "objective": "Señales",
+      "q": "Al abrir tu carpeta, los archivos tienen nombres extraños, no abren y aparece un mensaje que pide un pago. ¿Qué está pasando con mayor probabilidad?",
+      "options": [
+        { "t": "Una actualización del sistema cambió los nombres.", "fb": "No. Las actualizaciones no bloquean archivos ni piden pagos." },
+        { "t": "Un ataque de ransomware.", "fb": "Correcto. Archivos que no abren más una nota que exige pago son la señal típica." },
+        { "t": "El disco se llenó.", "fb": "No. Un disco lleno no muestra notas de rescate." },
+        { "t": "Un compañero te hizo una broma.", "fb": "No. Aunque lo parezca, una nota de rescate debe tratarse como un incidente real." }
+      ],
+      "correct": 1,
+      "explain": "Archivos que no abren, nombres cambiados y una nota de rescate son señales claras de ransomware. Desconecta y avisa."
+    },
+    {
+      "id": "rw-3", "objective": "Señales",
+      "q": "¿Cuál es una vía común por la que el ransomware entra a un equipo?",
+      "options": [
+        { "t": "Cambiar el fondo de pantalla por una imagen nueva.", "fb": "No. Cambiar el fondo de pantalla no instala programas." },
+        { "t": "Un adjunto engañoso, como una supuesta factura que no esperabas.", "fb": "Correcto. Los adjuntos y enlaces engañosos son una de las entradas más comunes." },
+        { "t": "Imprimir un documento en la impresora de la oficina.", "fb": "No. Imprimir no es una vía de entrada de ransomware." },
+        { "t": "Bloquear la pantalla al levantarte.", "fb": "No. Bloquear la pantalla es una buena práctica de seguridad." }
+      ],
+      "correct": 1,
+      "explain": "El ransomware suele entrar por adjuntos o enlaces engañosos, descargas no oficiales o sistemas sin actualizar."
+    },
+    {
+      "id": "rw-4", "objective": "Prevención",
+      "q": "¿Qué describe mejor la regla de respaldo 3-2-1?",
+      "options": [
+        { "t": "Hacer 3 respaldos al año, durante 2 años, en 1 solo disco.", "fb": "No. La regla trata de cuántas copias tener y dónde guardarlas, no de la frecuencia." },
+        { "t": "3 copias de tus datos, en 2 tipos de almacenamiento distintos, y 1 fuera de la red habitual.", "fb": "Correcto. La copia fuera de la red es la que el ransomware no puede alcanzar." },
+        { "t": "3 contraseñas, 2 antivirus y 1 cortafuegos.", "fb": "No. Esas son otras medidas de seguridad, no una regla de respaldos." },
+        { "t": "Guardar 3 archivos importantes en 2 carpetas del mismo equipo.", "fb": "No. Si todo está en el mismo equipo, el ransomware puede cifrarlo todo." }
+      ],
+      "correct": 1,
+      "explain": "3 copias, 2 tipos de almacenamiento, 1 fuera de la red (desconectada o en otra ubicación). Así siempre hay una copia a salvo."
+    },
+    {
+      "id": "rw-5", "objective": "Prevención",
+      "q": "¿Por qué las autoridades de ciberseguridad desaconsejan pagar el rescate?",
+      "options": [
+        { "t": "Porque el pago es imposible de realizar.", "fb": "No. El pago sí puede hacerse; el problema es lo que implica." },
+        { "t": "Porque pagar no garantiza recuperar los archivos y además financia al delito.", "fb": "Correcto. Y puede señalarte como alguien dispuesto a pagar, lo que atrae nuevos ataques." },
+        { "t": "Porque los archivos siempre se recuperan solos tras unos días.", "fb": "No. Los archivos cifrados no se recuperan solos." },
+        { "t": "Porque el antivirus devuelve el dinero si pagas.", "fb": "No. Ningún antivirus devuelve pagos de rescate." }
+      ],
+      "correct": 1,
+      "explain": "Pagar no garantiza nada, financia al delito y puede convertirte en objetivo otra vez. Esa decisión la toma la organización con especialistas."
+    },
+    {
+      "id": "rw-6", "objective": "Qué hacer",
+      "q": "Ves una nota de rescate en tu pantalla. ¿Qué haces?",
+      "options": [
+        { "t": "Responder a los atacantes para negociar un precio menor.", "fb": "No. Responder no está en tus manos y puede empeorar la situación." },
+        { "t": "Pagar rápido antes de que termine la cuenta regresiva.", "fb": "No. La cuenta regresiva busca presionarte; pagar no garantiza recuperar nada." },
+        { "t": "Desconectar el equipo de la red y avisar de inmediato a TI o soporte.", "fb": "Correcto. Desconectar evita que se extienda y TI puede actuar a tiempo." },
+        { "t": "Seguir trabajando en otra carpeta que todavía abre.", "fb": "No. El cifrado puede seguir avanzando; cada minuto cuenta." }
+      ],
+      "correct": 2,
+      "explain": "Desconecta de la red, no pagues ni respondas, y avisa de inmediato a TI o soporte."
+    }
+  ]
+}

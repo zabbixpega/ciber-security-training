@@ -1,0 +1,118 @@
+{
+  "topic": "ransomware",
+  "title": "Ransomware",
+  "subtitle": "Cuando tus archivos se vuelven rehenes",
+  "story": "Alex encuentra sus archivos con candado y una nota de rescate. Vemos cómo entró (una falsa factura), por qué no pagar y cómo TI restaura todo gracias a un respaldo 3-2-1.",
+  "bpm": 120,
+  "acts": [
+    {
+      "n": 1, "title": "Lunes, 9 a. m.", "function": "Gancho", "target": [0, 7.5],
+      "keyMessage": "Archivos que no abren y una nota que pide pago.",
+      "transition": "Glitch y zoom a la nota de rescate en el beat.",
+      "lines": [
+        {
+          "id": "vo-ransomware-a1-01", "who": "Narrador",
+          "text": "Lunes, nueve de la mañana. Alex abre su carpeta… y ningún archivo abre.",
+          "dir": "Tranquilo y soleado al inicio; frena en seco en «ningún archivo abre».",
+          "emph": ["ningún archivo abre"], "pauseAfter": 0.1,
+          "acting": "Alex llega con café y tararea; doble clic confiada; al fallar se congela (taza suspendida 2 frames).",
+          "vfx": "Rótulo «LUNES · 9:00»; vapor del café; archivos que tiemblan al clic y cambian a «bloqueado» con steps().",
+          "sound": "Pájaros y ambiente de oficina; sorbo de café; error suave por archivo."
+        },
+        {
+          "id": "vo-ransomware-a1-02", "who": "Alex",
+          "text": "¿Bloqueado? ¿Todo?",
+          "dir": "Incrédula, sube el tono.",
+          "emph": ["¿Todo?"], "pauseAfter": 0.1,
+          "acting": "Miedo: pupilas 0,6, parpadeo rápido, retroceso, gota de sudor, temblor; emote «💦».",
+          "vfx": "Zoom rápido a la cara de Alex (punch-in).",
+          "sound": "Golpe grave."
+        },
+        {
+          "id": "vo-ransomware-a1-03", "who": "Narrador",
+          "text": "«Paga para recuperarlos.»",
+          "dir": "Fría y plana, sin exagerar.",
+          "emph": ["Paga"], "pauseAfter": 0.3,
+          "acting": "Shock: boca en «O», cejas +8 px.",
+          "vfx": "Nota de rescate con impact frame + screen shake + cuenta regresiva roja con stroke draw-on; viñeta roja que late.",
+          "sound": "Bass boom de estilo meme + alarma corta; tic-tac."
+        }
+      ]
+    },
+    {
+      "n": 2, "title": "El candado", "function": "Concepto y ataque", "target": [7.5, 15],
+      "keyMessage": "El ransomware es malware que secuestra tus archivos y pide rescate; suele entrar por un adjunto engañoso.",
+      "transition": "Avance rápido de vuelta al lunes con líneas de velocidad.",
+      "lines": [
+        {
+          "id": "vo-ransomware-a2-01", "who": "Narrador",
+          "text": "Es ransomware: malware que secuestra tus archivos y pide un rescate.",
+          "dir": "Explicativo y claro.",
+          "emph": ["ransomware", "secuestra", "rescate"], "pauseAfter": 0.15, "pron": "ransomware = «ránsom-wer»",
+          "acting": "Alex mira la nota con preocupación (cejas hacia arriba en el centro).",
+          "vfx": "Título RANSOMWARE con texto cinético; cadenas que se dibujan alrededor de la carpeta.",
+          "sound": "Cadenas + candado."
+        },
+        {
+          "id": "vo-ransomware-a2-02", "who": "Narrador",
+          "text": "Llegó en una falsa factura y le puso candado a todo.",
+          "dir": "Como contando un secreto, rítmico al final.",
+          "emph": ["falsa factura", "candado a todo"], "pauseAfter": 0.3,
+          "acting": "Flashback: Alex, cansada el viernes, abre el adjunto y acepta un aviso sin mirar.",
+          "vfx": "Rebobinado con líneas de escaneo; adjunto «factura_pendiente.doc» con aviso amarillo; candados que caen sobre cada archivo en el beat.",
+          "sound": "Rebobinado de cinta; clic; candado por archivo en el beat; ka-ching irónico de estilo meme."
+        }
+      ]
+    },
+    {
+      "n": 3, "title": "¿Pagar?", "function": "Decisión", "target": [15, 22.5],
+      "keyMessage": "Pagar no garantiza nada y financia el delito: desconecta y avisa.",
+      "transition": "Shape morph de la nota a un escudo en el drop.",
+      "lines": [
+        {
+          "id": "vo-ransomware-a3-01", "who": "Narrador",
+          "text": "La cuenta regresiva presiona. ¿Pagar? No garantiza recuperar nada y financia el delito.",
+          "dir": "Tensión creciente; «¿Pagar?» como pregunta retórica, luego firme.",
+          "emph": ["¿Pagar?", "No garantiza", "financia el delito"], "pauseAfter": 0.15,
+          "acting": "Tensión (párpados al 35 %, mano hacia el botón PAGAR) → duda (se detiene a medio camino).",
+          "vfx": "Botón PAGAR que late; dos razones tachadas con trim-path; el botón se agrieta y se cae.",
+          "sound": "Latido acelerado; thud por razón; sad trombone de estilo meme sobre el botón (no sobre Alex)."
+        },
+        {
+          "id": "vo-ransomware-a3-02", "who": "Alex",
+          "text": "No pago. Desconecto y aviso a {{CANAL_REPORTE_CORTO}}.",
+          "dir": "Decidida, voz firme.",
+          "emph": ["No pago", "aviso"], "pauseAfter": 0.3,
+          "acting": "Determinación: cejas hacia el centro, asentimiento; tira del cable (smear); emote «!».",
+          "vfx": "La nota se transforma en escudo (shape morph) con onda de choque.",
+          "sound": "Clic de desconexión + impacto positivo; drop de la música."
+        }
+      ]
+    },
+    {
+      "n": 4, "title": "El superpoder 3-2-1", "function": "Acción y cierre", "target": [22.5, 30],
+      "keyMessage": "Un respaldo 3-2-1 salva el día: 3 copias, 2 medios, 1 desconectada.",
+      "transition": "Confetti y tarjeta final.",
+      "lines": [
+        {
+          "id": "vo-ransomware-a4-01", "who": "Narrador",
+          "text": "TI restaura todo desde el respaldo.",
+          "dir": "Alivio, cálido.",
+          "emph": ["respaldo"], "pauseAfter": 0.15,
+          "acting": "El técnico de TI entra y saluda; Alex exhala aliviada (ojos cerrados 10 frames).",
+          "vfx": "Los candados se abren en cascada; los archivos recuperan su color con destellos.",
+          "sound": "Candado que se abre por archivo + sparkle."
+        },
+        {
+          "id": "vo-ransomware-a4-02", "who": "Narrador",
+          "text": "La regla tres, dos, uno: tres copias, dos medios distintos y una desconectada.",
+          "dir": "Entusiasta; los números, uno por golpe de ritmo.",
+          "emph": ["tres", "dos", "una desconectada"], "pauseAfter": 0.6, "pron": "Leer «3-2-1» como «tres, dos, uno».",
+          "acting": "Alex posa como superhéroe y guiña al final.",
+          "vfx": "3 · 2 · 1 con texto cinético en el beat; 3 documentos, disco + nube, disco con el cable cortado; lema RESPALDA · ACTUALIZA · AVISA; confetti.",
+          "sound": "Golpe por número; ding por elemento; acorde final + sparkle."
+        }
+      ]
+    }
+  ]
+}

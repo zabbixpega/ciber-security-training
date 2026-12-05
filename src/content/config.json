@@ -1,0 +1,8 @@
+{
+  "appName": "CiberSeguro",
+  "orgName": "NubeCorp",
+  "CANAL_REPORTE": "tu área de TI o soporte",
+  "CANAL_REPORTE_CORTO": "TI",
+  "passScore": 5,
+  "topics": ["phishing", "malware", "ransomware"]
+}

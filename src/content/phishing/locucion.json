@@ -1,0 +1,118 @@
+{
+  "topic": "phishing",
+  "title": "Phishing",
+  "subtitle": "El anzuelo que llega a tu bandeja",
+  "story": "Alex recibe un correo de un «bono» con prisa, logo copiado y un enlace a una página falsa. Hace zoom, detecta tres señales, no hace clic, verifica por otro canal y lo reporta a TI.",
+  "bpm": 120,
+  "acts": [
+    {
+      "n": 1, "title": "El anzuelo", "function": "Gancho", "target": [0, 7.5],
+      "keyMessage": "El phishing se disfraza de algo atractivo, conocido y urgente.",
+      "transition": "Whip zoom hacia la laptop de Alex (12 frames) con líneas de velocidad, en el beat.",
+      "lines": [
+        {
+          "id": "vo-phishing-a1-01", "who": "Narrador",
+          "text": "«¡Ganaste un bono! Tienes una hora para reclamarlo.» ¿Suena demasiado bien?",
+          "dir": "La cita, con voz de notificación emocionada y rápida; la pregunta, lenta y cómplice, con media sonrisa.",
+          "emph": ["bono", "una hora", "demasiado bien"], "pauseAfter": 0.25,
+          "acting": "Sin personaje: el teléfono vibra y la notificación es la protagonista.",
+          "vfx": "0,0 s: el teléfono vibra (shake 3 px) y la notificación salta con pop (0→110→100 %, ease-out-back) + impact frame amarillo. 1,2 s: confetti falso y monedas que caen; reloj «1 HORA» con texto cinético que late en el beat. 3,4 s: todo se congela y se desatura en «¿Suena demasiado bien?».",
+          "sound": "0,0 s: vibración + notificación + bass boom de estilo meme. 1,2 s: ka-ching. 3,4 s: record scratch y silencio de música 0,4 s."
+        },
+        {
+          "id": "vo-phishing-a1-02", "who": "Narrador",
+          "text": "Así pesca el phishing: un engaño disfrazado de algo conocido.",
+          "dir": "Revelación con picardía; «phishing» se pronuncia «fishing».",
+          "emph": ["phishing", "engaño"], "pauseAfter": 0.3, "pron": "phishing = «fishing»",
+          "acting": "Sin personaje.",
+          "vfx": "La notificación se convierte en sobre y el sobre en anzuelo (shape morph, 20 frames). Un pez-correo nada hacia el anzuelo. Título PHISHING con texto cinético y trim-path amarillo. Salida con whip zoom y líneas de velocidad.",
+          "sound": "Whoosh en el morph; burbujas; golpe grave con el título; whip en la transición."
+        }
+      ]
+    },
+    {
+      "n": 2, "title": "Todo se ve oficial", "function": "Ataque", "target": [7.5, 15],
+      "keyMessage": "El correo falso copia la imagen de la empresa y lleva a una página que roba tu contraseña.",
+      "transition": "Freeze frame con record scratch y desaturación en el beat.",
+      "lines": [
+        {
+          "id": "vo-phishing-a2-01", "who": "Alex",
+          "text": "¡Por fin, un bono para mí!",
+          "dir": "Ilusión genuina, casi canta «para mí».",
+          "emph": ["Por fin", "para mí"], "pauseAfter": 0.15,
+          "acting": "Emote «♥». Pupilas 1,25, cejas +8 px, sonrisa amplia; salto de 12 px con squash al aterrizar; boca que habla.",
+          "vfx": "Sparkles alrededor de Alex; corazones que flotan; luz cálida.",
+          "sound": "Ka-ching de estilo meme + campanita."
+        },
+        {
+          "id": "vo-phishing-a2-02", "who": "Narrador",
+          "text": "Logo perfecto, botón urgente… Y detrás, una página falsa que roba tu contraseña.",
+          "dir": "Enumeración rápida; baja el tono y el ritmo en «roba tu contraseña».",
+          "emph": ["Logo perfecto", "botón urgente", "roba tu contraseña"], "pauseAfter": 0.25,
+          "acting": "Alex se inclina 6° hacia la pantalla, lee con los ojos; el dedo se acerca al botón y se congela 0,3 s; escribe la contraseña con entusiasmo.",
+          "vfx": "El correo se arma por piezas con pop; brillo (shine) que recorre el botón; página de login falsa; los puntos de la contraseña vuelan como partículas hacia una sombra con ojos amarillos; viñeta roja que late.",
+          "sound": "Clic por pieza; tic-tac; tecleo; reverse whoosh cuando vuelan los datos; risita grave de la sombra (sting)."
+        }
+      ]
+    },
+    {
+      "n": 3, "title": "Hagamos zoom", "function": "Señales y decisión", "target": [15, 22.5],
+      "keyMessage": "Prisa, remitente con letras cambiadas y enlace que no coincide: señales de phishing.",
+      "transition": "Shape morph del anzuelo a un escudo con onda de choque en el drop.",
+      "lines": [
+        {
+          "id": "vo-phishing-a3-01", "who": "Narrador",
+          "text": "Pero mira de cerca.",
+          "dir": "Corte en seco, como pausando un video.",
+          "emph": ["de cerca"], "pauseAfter": 0.15,
+          "acting": "Alex congelada a medio movimiento.",
+          "vfx": "Freeze frame (desaturación + marco discontinuo); entra una lupa con smear frame; zoom de cámara al correo.",
+          "sound": "Record scratch de estilo meme + silencio de música 0,5 s."
+        },
+        {
+          "id": "vo-phishing-a3-02", "who": "Narrador",
+          "text": "Prisa. Un cero en el remitente. Un enlace que no es de la empresa.",
+          "dir": "Tono de detective; una señal por golpe de ritmo; «cero» bien marcado.",
+          "emph": ["Prisa", "cero", "enlace"], "pauseAfter": 0.15,
+          "acting": "Sospecha: un párpado al 40 % y el otro al 10 %, ceja +4 px; emote «?» y luego «!».",
+          "vfx": "Tres marcas con trim-path rojo y etiquetas numeradas en el beat: reloj; «nubec0rp» (el 0 crece con texto cinético + glitch + impact frame); tooltip con la URL real.",
+          "sound": "Thud por señal; glitch metálico en el «0»; beep de error en el enlace."
+        },
+        {
+          "id": "vo-phishing-a3-03", "who": "Alex",
+          "text": "Uy… ni un clic.",
+          "dir": "Primero sorpresa contenida, luego decidida y con media sonrisa.",
+          "emph": ["ni un clic"], "pauseAfter": 0.3,
+          "acting": "Shock breve (boca en «O») → determinación: cejas hacia el centro, asentimiento, aparta la mano del trackpad.",
+          "vfx": "Anzuelo → escudo (shape morph) con onda de choque y destellos.",
+          "sound": "Whoosh + impacto positivo; drop de la música."
+        }
+      ]
+    },
+    {
+      "n": 4, "title": "Pausa, verifica, reporta", "function": "Acción y cierre", "target": [22.5, 30],
+      "keyMessage": "Verifica por un canal propio y reporta el correo: así nadie más cae.",
+      "transition": "Confetti y tarjeta final con el lema.",
+      "lines": [
+        {
+          "id": "vo-phishing-a4-01", "who": "Narrador",
+          "text": "Alex verifica por otro canal y reporta el correo a {{CANAL_REPORTE_CORTO}}.",
+          "dir": "Satisfecho, ritmo firme.",
+          "emph": ["verifica", "reporta"], "pauseAfter": 0.2,
+          "acting": "Alex llama a TI con el teléfono (alivio: hombros bajan, ojos cerrados 10 frames); arrastra el correo al botón de reporte.",
+          "vfx": "Llamada con el técnico de TI que asiente; el correo vuela al botón «Reportar» con smear; check verde con stroke draw-on.",
+          "sound": "Tono de llamada; whoosh; pop de confirmación."
+        },
+        {
+          "id": "vo-phishing-a4-02", "who": "Narrador",
+          "text": "Gracias al reporte, nadie más cae. Pausa, verifica, reporta.",
+          "dir": "Orgulloso; el lema final en tres golpes claros con una micro pausa antes.",
+          "emph": ["nadie más cae", "Pausa", "verifica", "reporta"], "pauseAfter": 0.6,
+          "acting": "Compañeros aparecen detrás y celebran; Alex guiña un ojo.",
+          "vfx": "Escudo grande que cubre a todo el equipo; el correo falso se rompe en partículas; lema en texto cinético al beat; confetti.",
+          "sound": "Cristal roto suave; 0,3 s de silencio antes del lema; golpe por palabra; acorde final + sparkle."
+        }
+      ]
+    }
+  ]
+}
