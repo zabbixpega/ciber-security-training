@@ -3,3 +3,10 @@ dist/
 *.log
 .DS_Store
 shots/
+
+# Claves locales (no subir)
+.env
+.env.*
+
+# Arte de prueba generado (no versionar)
+art/recraft/*.svg
